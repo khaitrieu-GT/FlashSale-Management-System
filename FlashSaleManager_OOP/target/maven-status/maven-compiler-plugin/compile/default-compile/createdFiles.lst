@@ -1,0 +1,11 @@
+com\mycompany\flashsalemanager_oop\Product.class
+com\mycompany\flashsalemanager_oop\FlashSaleEvent.class
+com\mycompany\flashsalemanager_oop\ProductManagement.class
+com\mycompany\flashsalemanager_oop\FlashSaleItem.class
+com\mycompany\flashsalemanager_oop\FlashSaleManagement.class
+com\mycompany\flashsalemanager_oop\Order.class
+com\mycompany\flashsalemanager_oop\CustomerManagement.class
+com\mycompany\flashsalemanager_oop\Customer.class
+com\mycompany\flashsalemanager_oop\OrderManagement.class
+com\mycompany\flashsalemanager_oop\FlashSaleEvent$Status.class
+com\mycompany\flashsalemanager_oop\Main.class
